@@ -710,41 +710,41 @@ test = ["pytest (>=6)"]
 
 [[package]]
 name = "fastmcp"
-version = "4.2.6"
+version = "4.2.8"
 description = "The fast, Pythonic way to build MCP servers and clients."
 optional = false
 python-versions = ">=3.11"
 groups = ["main", "dev"]
 files = [
-    {file = "fastmcp-4.2.6-py3-none-any.whl", hash = "sha256:828b8b34f4b0b4656ee7e2cdfc49989e30d6a2b4b3d234fd3203fe1bb3632734"},
-    {file = "fastmcp-4.2.6.tar.gz", hash = "sha256:df629f183202124342a2cad58b069b4058d8bb53696a015694e41b128bf21651"},
+    {file = "fastmcp-4.2.8-py3-none-any.whl", hash = "sha256:bd156e02f373510cf77bd7c9e2b85db58b5dd762a4ed0a3433e2d02781eef2b8"},
+    {file = "fastmcp-4.2.8.tar.gz", hash = "sha256:57a1081526636d97e67a66559b5627ec99297b8564db679fff932e33ee043f41"},
 ]
 markers = {main = "extra == \"mcp\" and python_version < \"4.0\"", dev = "python_version < \"4.0\""}
 
 [package.dependencies]
-fastmcp-slim = {version = "4.2.6", extras = ["client", "server"]}
+fastmcp-slim = {version = "4.2.8", extras = ["client", "server"]}
 
 [package.extras]
-anthropic = ["fastmcp-slim[anthropic] (==4.2.6)"]
-apps = ["fastmcp-slim[apps] (==4.2.6)"]
-azure = ["fastmcp-slim[azure] (==4.2.6)"]
-code-mode = ["fastmcp-slim[code-mode] (==4.2.6)"]
-events = ["fastmcp-events (==4.2.6)"]
-gemini = ["fastmcp-slim[gemini] (==4.2.6)"]
-jev = ["fastmcp-slim[jev] (==4.2.6)"]
-openai = ["fastmcp-slim[openai] (==4.2.6)"]
-tasks = ["fastmcp-tasks (==4.2.6)"]
+anthropic = ["fastmcp-slim[anthropic] (==4.2.8)"]
+apps = ["fastmcp-slim[apps] (==4.2.8)"]
+azure = ["fastmcp-slim[azure] (==4.2.8)"]
+code-mode = ["fastmcp-slim[code-mode] (==4.2.8)"]
+events = ["fastmcp-events (==4.2.8)"]
+gemini = ["fastmcp-slim[gemini] (==4.2.8)"]
+jev = ["fastmcp-slim[jev] (==4.2.8)"]
+openai = ["fastmcp-slim[openai] (==4.2.8)"]
+tasks = ["fastmcp-tasks (==4.2.8)"]
 
 [[package]]
 name = "fastmcp-slim"
-version = "4.2.6"
+version = "4.2.8"
 description = "The dependency-slim FastMCP package."
 optional = false
 python-versions = ">=3.11"
 groups = ["main", "dev"]
 files = [
-    {file = "fastmcp_slim-4.2.6-py3-none-any.whl", hash = "sha256:20fa67fd970ef806aa8b387db6a4f2a8d6fc37007186169c90f050ccb3bcec04"},
-    {file = "fastmcp_slim-4.2.6.tar.gz", hash = "sha256:15467ae9bb3fc80897dec7b37eab5310b47b75066b56720e286a3c08fd469577"},
+    {file = "fastmcp_slim-4.2.8-py3-none-any.whl", hash = "sha256:632d10e3c5e9436c9deff8704559e4e695a73f50b8d1b054db56e5de8dd27040"},
+    {file = "fastmcp_slim-4.2.8.tar.gz", hash = "sha256:11aa95ba7be67d9b1e4d3b455e63098405bed897a632133a46aff51399e3b8e6"},
 ]
 markers = {main = "extra == \"mcp\" and python_version < \"4.0\"", dev = "python_version < \"4.0\""}
 
@@ -2489,14 +2489,14 @@ test = ["defusedxml (>=0.7.1)"]
 
 [[package]]
 name = "sphinx-autodoc-typehints"
-version = "3.17.7"
+version = "3.17.10"
 description = "Render Python type hints in Sphinx autodoc documentation"
 optional = false
 python-versions = ">=3.12"
 groups = ["dev"]
 files = [
-    {file = "sphinx_autodoc_typehints-3.17.7-py3-none-any.whl", hash = "sha256:ed74adcd3f54f6c9530a7ffebe52c6c771c1371248641208b3d69fe4e88ff3bb"},
-    {file = "sphinx_autodoc_typehints-3.17.7.tar.gz", hash = "sha256:7796aec473aafac09d37158586fe96092ac50c4c66b427b24b7101343ce084bd"},
+    {file = "sphinx_autodoc_typehints-3.17.10-py3-none-any.whl", hash = "sha256:dfa904d0b66587ec819ab60857f267ddb6c7d562c2a0732d65d93fc15da99a78"},
+    {file = "sphinx_autodoc_typehints-3.17.10.tar.gz", hash = "sha256:5d90182f232559e55da51375056360f6348de3c24f1c5df87737cbe9eaa8a443"},
 ]
 
 [package.dependencies]
@@ -2728,14 +2728,14 @@ shellingham = ">=1.3.0"
 
 [[package]]
 name = "types-pyyaml"
-version = "6.0.12.20261122"
+version = "6.0.12.20261206"
 description = "Typing stubs for PyYAML"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "types_pyyaml-6.0.12.20261122-py3-none-any.whl", hash = "sha256:689fbbe883b60471166dede9dba6ac0dbdbcf0ea98062d7ec195430f5bbdb009"},
-    {file = "types_pyyaml-6.0.12.20261122.tar.gz", hash = "sha256:7fa577c893a1db255cbb02320884ffcb97b7a219fe515bec6c5f15d5d3af41ed"},
+    {file = "types_pyyaml-6.0.12.20261206-py3-none-any.whl", hash = "sha256:ff9edf01ca2e513a10bfee745e6be045dc4e835491ecb4b2c55b583bfc6675a6"},
+    {file = "types_pyyaml-6.0.12.20261206.tar.gz", hash = "sha256:1acf26554738b7149f32e6ee4337cbee0ac2223d385f8369fdfb0c2c6b70a44e"},
 ]
 
 [[package]]
